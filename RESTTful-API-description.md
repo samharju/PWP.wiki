@@ -200,7 +200,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
-
+http://kevinalbs.com/connect4/back-end/info.html
 ---
 <details>
 <summary>

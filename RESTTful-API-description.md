@@ -94,11 +94,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 :pencil2: 
 This API can be used to play a multiplayer game of gomoku using different clients.  
 Client can:   
-	* Create a gameboard,  
-	* join a game,  
-	* Post a move,  
-	* get the state of the game  
-	* see leaderboards  
+* Create a gameboard,  
+* join a game,  
+* Post a move,  
+* get the state of the game  
+* see leaderboards  
 
 ## Main concepts and relations
 ---

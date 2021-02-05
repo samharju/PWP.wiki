@@ -151,7 +151,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 This api perimits user play gomoku game.
 User will register on site. User will see a list of other active users, User can see the leaderboard from previous games. User can play either alone against computer or with other player. In 2 player mode players meet each other in the lobby and are assigned to the same game. During play the user sees the gameboard where all already played paws are visible. When on their own turn the player can place a new pawn. Players will be notified when it is his/her turn and when the game ends. Also win or lose of game will be notified. When game ends and result will stored on leaderboard.
 
-
+![diagram](/uploads/dl1_sketch.jpg)
 
 ## API uses
 ---

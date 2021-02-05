@@ -98,7 +98,8 @@ Client can:
 * join a game,  
 * Post a move,  
 * get the state of the game  
-* see leaderboards  
+* see leaderboards
+Gomoku is a simple and fun way to kill time and creating a cross platform client agnostic platform is a handy way to organize multiplayer games. 
 
 ## Main concepts and relations
 ---
@@ -189,7 +190,8 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+This api could be used to play gomoku  from practically any device capable for an internet connection: From a mobile client written for smartphones, a commandline interface via text commands, in a web interface or even a dedicated gomoku client you can install on a computer.
 
 
 

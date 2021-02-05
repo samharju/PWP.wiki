@@ -192,6 +192,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: 
 This api could be used to play gomoku  from practically any device capable for an internet connection: From a mobile client written for smartphones, a commandline interface via text commands, in a web interface or even a dedicated gomoku client you can install on a computer.
+Since it is a game all the clients would provide roughly the same functionality as far as the api is concerned but each one could be implemented on the front end however the developer likes. a command line interface could for example draw the gameboard with ascii art while a full fledged mobile app could display a slightly more userfriendly interface that has icons for example. Perhaps the icons could even be stored in the database itself.
 
 
 

@@ -98,7 +98,7 @@ Client can:
 * join a game,  
 * Post a move,  
 * get the state of the game  
-* see leaderboards
+* see leaderboards  
 Gomoku is a simple and fun way to kill time and creating a cross platform client agnostic platform is a handy way to organize multiplayer games. 
 
 ## Main concepts and relations
@@ -147,9 +147,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: *Write here your text and draw the diagram*  
 This api perimits user play gomoku game.
-User will register on site. User will see a list of other active users, User can see the leaderboard from previous games. User can play either alone against computer or with other player. In 2 player mode players meet each other in the lobby and are assigned to the same game. During play the user sees the gameboard where all already played paws are visible. When on their own turn the player can place a new pawn. Players will be notified when it is his/her turn and when the game ends. Also win or lose of game will be notified.when game ends and result will stored on leaderboard.
+User will register on site. User will see a list of other active users, User can see the leaderboard from previous games. User can play either alone against computer or with other player. In 2 player mode players meet each other in the lobby and are assigned to the same game. During play the user sees the gameboard where all already played paws are visible. When on their own turn the player can place a new pawn. Players will be notified when it is his/her turn and when the game ends. Also win or lose of game will be notified. When game ends and result will stored on leaderboard.
 
 
 
@@ -190,8 +190,8 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: 
-This api could be used to play gomoku  from practically any device capable for an internet connection: From a mobile client written for smartphones, a commandline interface via text commands, in a web interface or even a dedicated gomoku client you can install on a computer.
+:pencil2:  
+This api could be used to play gomoku from practically any device capable for an internet connection: From a mobile client written for smartphones, a commandline interface via text commands, in a web interface or even a dedicated gomoku client you can install on a computer.
 Since it is a game all the clients would provide roughly the same functionality as far as the api is concerned but each one could be implemented on the front end however the developer likes. a command line interface could for example draw the gameboard with ascii art while a full fledged mobile app could display a slightly more userfriendly interface that has icons for example. Perhaps the icons could even be stored in the database itself.
 
 

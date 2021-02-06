@@ -239,8 +239,14 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 http://kevinalbs.com/connect4/back-end/info.html
 
-https://github.com/cralcubo/tic-tac-toe-rest
-
+https://github.com/cralcubo/tic-tac-toe-rest  
+This tic tac toe api provides very similar logic that we are designing. It is a CRUD REST.
+All the regular HTTP-methods are supported and they function as one would generally
+expect:
+* POST - create new resource
+* PUT - modify the state of existing resource instance
+* GET - retrieve existing resource instance
+* DELETE - remove resource instance
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|

@@ -246,17 +246,17 @@ Explanation form linked page:
 * **/getMoves**
 * Main Checking
 * Parameters
- - board_data: A single string containing 49 characters
- - player (optional): Which player (1 or 2) to find moves for.
+ -- board_data: A single string containing 49 characters
+ -- player (optional): Which player (1 or 2) to find moves for.
 * Returns a JSON object. It contains the column of the move mapping to it's relative min-max score
 
 * **/hasWon**
 * Checks if a board is a winning board for a player. Only checks for a single piece.
 * Pameters
- - board_data (same as above) 
- - player (optional) Which player (1 or 2) to find moves for..
- - i The ith row (with 0 being top and 6 being bottom) of the piece to check
- - j The jth column (with 0 being left and 6 being right) of the piece to check
+ ** board_data (same as above) 
+ ** player (optional) Which player (1 or 2) to find moves for..
+ ** i The ith row (with 0 being top and 6 being bottom) of the piece to check
+ ** j The jth column (with 0 being left and 6 being right) of the piece to check
 
 https://github.com/cralcubo/tic-tac-toe-rest  
 This tic tac toe api provides very similar logic that we are designing. It is a CRUD REST.

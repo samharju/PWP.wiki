@@ -238,7 +238,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 :pencil2: *Write here your text*
 
 http://kevinalbs.com/connect4/back-end/info.html
-* Pure REST
+* RPC
 
 Explanation form linked page:
 * One functional endpoint, all can be used as either GET or POST requests.

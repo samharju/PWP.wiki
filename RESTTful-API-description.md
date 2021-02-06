@@ -258,15 +258,48 @@ Explanation form linked page:
 * - i The ith row (with 0 being top and 6 being bottom) of the piece to check
 * - j The jth column (with 0 being left and 6 being right) of the piece to check
 
-https://github.com/cralcubo/tic-tac-toe-rest  
-This tic tac toe api provides very similar logic that we are designing. It is a CRUD REST.
-All the regular HTTP-methods are supported and they function as one would generally
-expect:
+
+### https://github.com/cralcubo/tic-tac-toe-rest  
+This tic tac toe rest api provides similar functionality as what we are desinging. It is a CRUD REST.
+All the regular HTTP-methods are supported and they function as one would generally expect:
 * POST - create new resource
 * PUT - modify the state of existing resource instance
 * GET - retrieve existing resource instance
 * DELETE - remove resource instance
 
+
+##### GET /rest/games[?expand=true]
+
+Returns a list of games, with expand the json format will be expanded to include details.
+
+##### GET /rest/games/{id}
+
+Get an existing game.
+
+##### POST /rest/games
+
+Create new game.
+
+##### PUT /rest/games/{id} --data "{status:"aStatus"}"
+
+Change game status, valid choices: STARTED/FINISHED.
+
+##### DELETE /rest/games/{id}
+
+Remove game instance.
+
+##### GET /rest/players
+
+Get list of all players.
+
+##### GET /rest/players/{playerId}
+
+Get details of a player.
+
+##### POST /rest/players/{playerId}/{aCoordinate}
+
+Make a move in a game that player is active in.
+ 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|

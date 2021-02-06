@@ -243,15 +243,13 @@ http://kevinalbs.com/connect4/back-end/info.html
 Explanation form linked page:
 * One functional endpoint, all can be used as either GET or POST requests.
 
-* **/getMoves**
-* Main Checking
+* **/getMoves** - Main Checking
 * Parameters
   * board_data: A single string containing 49 characters
   * player (optional): Which player (1 or 2) to find moves for.
 * Returns a JSON object. It contains the column of the move mapping to it's relative min-max score
 
-* **/hasWon**
-* Checks if a board is a winning board for a player. Only checks for a single piece.
+* **/hasWon** - Checks if a board is a winning board for a player. Only checks for a single piece.
 * Pameters
   * board_data (same as above) 
   * player (optional) Which player (1 or 2) to find moves for..

@@ -239,6 +239,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 http://kevinalbs.com/connect4/back-end/info.html
 
+https://github.com/cralcubo/tic-tac-toe-rest
 
 
 ## Resources allocation

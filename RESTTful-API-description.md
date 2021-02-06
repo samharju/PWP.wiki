@@ -303,6 +303,6 @@ Make a move in a game that player is active in.
 |:------: |:----------:|:----------------:|
 |Overview| Sami Harju| 1h| 
 |Related work| Sami Harju | 1h| 
-|||| 
-|||| 
+|Main concepts and relations| Teemu Hannula | 1h| 
+|Related work| Teemu Hannula | 1h| 
 |||| 

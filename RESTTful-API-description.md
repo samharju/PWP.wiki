@@ -301,8 +301,8 @@ Make a move in a game that player is active in.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Overview| Sami Harju| 1h| 
+|Related work| Sami Harju | 1h| 
 |||| 
 |||| 
 |||| 

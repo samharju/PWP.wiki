@@ -237,7 +237,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-http://kevinalbs.com/connect4/back-end/info.html
+### http://kevinalbs.com/connect4/back-end/info.html
 * RPC
 
 Explanation form linked page:

@@ -305,4 +305,6 @@ Make a move in a game that player is active in.
 |Related work| Sami Harju | 1h| 
 |Main concepts and relations| Teemu Hannula | 1h| 
 |Related work| Teemu Hannula | 1h| 
+|Overview| Tuukka Veteli | 40 min|
+|API uses| Tuukka Veteli | 1h|
 |||| 

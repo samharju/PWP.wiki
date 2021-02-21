@@ -297,7 +297,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| DB planning and modeling,Typing up the plans | Tuukka Veteli | 2h | 
 |||| 
 |||| 
 |||| 

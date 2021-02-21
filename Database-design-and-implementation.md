@@ -114,9 +114,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| username | string | - | - | unique | primary key | 
+| password | string | - | - |        |             | 
+| win_precentage| float | 0< | total win% | - | - |
+| wins | int | 0< | total wins | - | - |
+| losses | int | 0< | total losses | - | - | 
 
 
 ### game

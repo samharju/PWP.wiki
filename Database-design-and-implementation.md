@@ -107,9 +107,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
-
 ### user
+Contains all the users. username is referenced by game and solo_game.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -122,6 +121,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 
 ### game
+Contains a list of games that have been/are being played players of the game are linked to the game via the foreign keys "player1" and "player2". Field "rules" is a foreign key to the "rules" tables id where various rulesets can be entered.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -137,6 +137,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ### solo_game
 
+Solo_game is essentially the same as game except a user can play on their own.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -147,6 +149,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 | rules | int | - | reference to rule table id | - | foreign key | 
 
 ### rules
+Contains preconfigured rulesets to use in a gomoku game.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|

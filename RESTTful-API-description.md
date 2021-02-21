@@ -92,14 +92,13 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 ---
 
 :pencil2: 
-This API can be used to play a multiplayer game of gomoku using different clients.  
-Client can:   
-* Create a game,  
-* join a game,  
-* Post a move,  
-* get the state of the game  
-* see leaderboards  
-Gomoku is a simple and fun way to kill time and creating a cross platform client agnostic platform is a handy way to organize multiplayer games. 
+
+This API implements a generic gomoku-engine. Gomoku is the expanded game of tic-tac-toe. Instead of 3x3 grid and getting three 
+tics in a row, you can play on MxN grid with winning condition of your liking. You can find an opponent from list of games, create a game to wait for
+opponent or play alone against a bot. You can modify game rules: change the playable surface size or number of required 
+marks in line to win. Create a new rule set or use ones created by others. Game stats are saved and you can see how you do on leaderboards.
+This API is a perfect fit for you, if you want to provide some extracurricular activities on your application with zero effort!
+
 
 ## Main concepts and relations
 ---
@@ -148,8 +147,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2:  
-This api perimits user play gomoku game.
-User will register on site. User will see a list of other active users, User can see the leaderboard from previous games. User can play either alone against computer or with other player. In 2 player mode players meet each other in the lobby and are assigned to the same game. During play the user sees the gameboard where all already played paws are visible. When on their own turn the player can place a new pawn. Players will be notified when it is his/her turn and when the game ends. Also win or lose of game will be notified. When game ends and result will stored on leaderboard. User can delete current game and remove their user name.
+As first step, you need to create an user. Logged in user can fetch list of games that are waiting for opponent, or create a new game.
+Game has information on current board state, participants, whose turn it is and is a winner declared. Single- and multiplayer
+games have separate resources. When a game ends, results are stored under user information. 
+Each user has statistics over played games. List of users functions as a leaderboard. Leaderboard can be ordered by win percentage or win count.
+Without login, client can only read leaderboards.
 
 
 ![diagram](uploads/dl1_sketch.png)
@@ -192,8 +194,15 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2:  
-This api could be used to play gomoku from practically any device capable for an internet connection: From a mobile client written for smartphones, a commandline interface via text commands, in a web interface or even a dedicated gomoku client you can install on a computer.
-Since it is a game all the clients would provide roughly the same functionality as far as the api is concerned but each one could be implemented on the front end however the developer likes. a command line interface could for example draw the gameboard with ascii art while a full fledged mobile app could display a slightly more userfriendly interface that has icons for example. Perhaps the icons could even be stored in the database itself.
+This api could be used to play gomoku from practically any device capable for an internet connection: 
+From a mobile client written for smartphones, a commandline interface via text commands, in a web interface or even a 
+dedicated gomoku client you can install on a computer. Since it is a game all the clients would provide roughly the same 
+functionality as far as the api is concerned but each one could be implemented on the front end however the developer likes. 
+A command line interface could for example draw the gameboard with ascii art while a full fledged mobile app could display 
+a slightly more user friendly interface that has icons for example. Perhaps the icons could even be stored in the database itself.
+
+This API could be modified to implement checker or battleship games. Some changes would be required how each logged in user
+will receive information of the game state. Game creation/joining, users and leaderboard could function almost as is.
 
 
 
@@ -238,6 +247,10 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 :pencil2: *Write here your text*
 
 ### http://kevinalbs.com/connect4/back-end/info.html
+
+This API implements the classic Connect4 game, where you have to drop coins from the top of the rack. First player
+to get four in a row, column or diagonal wins.
+
 * RPC
 
 Explanation form linked page:

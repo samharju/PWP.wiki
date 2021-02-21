@@ -133,7 +133,7 @@ Contains a list of games that have been/are being played players of the game are
 | player2 | string | - | player 2 username | - | foreign key | 
 | board | string | - | current state of the game board | - |  | 
 | turn | int | 0,1,2 | which players turn it is | - |  | 
-| winner | int | 0,1,2 | who's the winner of the game | - | - | 
+| winner | int | 0,1,2 | 0: in progress 1: p1 won the game 2: p2 won the game | - | - | 
 | rules | string | 0< | reference to rule table name attribute | - | foreign key | 
 
 

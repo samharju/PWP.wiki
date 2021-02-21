@@ -107,6 +107,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
+
+![](https://cdn.discordapp.com/attachments/800981048686411779/813013974261170196/unknown.png)
 ### user
 Contains all the users. username is referenced by game and solo_game.
 

@@ -126,9 +126,13 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| id |||||| 
+| player1 | string | - | player 1 username | - | foreign key | 
+| player2 | string | - | player 2 username | - | foreign key | 
+| board | string | - | current state of the game board | - |  | 
+| turn | int | - | which players turn it is | - |  | 
+| winner | int | - | who's the winner of the game | - | - | 
+| rules | int | - | reference to rule table id | - | foreign key | 
 
 
 ### solo_game

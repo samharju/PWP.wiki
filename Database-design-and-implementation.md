@@ -132,9 +132,9 @@ Contains a list of games that have been/are being played players of the game are
 | player1 | string | - | player 1 username | - | foreign key | 
 | player2 | string | - | player 2 username | - | foreign key | 
 | board | string | - | current state of the game board | - |  | 
-| turn | int | 1,2 | which players turn it is | - |  | 
-| winner | int | 1,2 | who's the winner of the game | - | - | 
-| rules | int | 0< | reference to rule table id | - | foreign key | 
+| turn | int | 0,1,2 | which players turn it is | - |  | 
+| winner | int | 0,1,2 | who's the winner of the game | - | - | 
+| rules | string | 0< | reference to rule table name attribute | - | foreign key | 
 
 
 ### solo_game
@@ -156,7 +156,7 @@ Contains preconfigured rulesets to use in a gomoku game.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| id | int | 0< | - | - | primary key |
+| name | string | 0< | - | - | primary key |
 |rows | int | 0< | gameboard rows | - | - | 
 |collumns | int | 0< | gameboard collumns | - | - | 
 | winning_tick_count | int | 0< | amount of ticks in a row to win game | - | - | 

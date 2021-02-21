@@ -134,7 +134,7 @@ Contains a list of games that have been/are being played players of the game are
 | board | string | - | current state of the game board | - |  | 
 | turn | int | 0,1,2 | which players turn it is | - |  | 
 | winner | int | 0,1,2 | 0: in progress 1: p1 won the game 2: p2 won the game | - | - | 
-| rules | string | 0< | reference to rule table name attribute | - | foreign key | 
+| rules | string | 0< | reference to rule table name field | - | foreign key | 
 
 
 ### solo_game
@@ -148,7 +148,7 @@ Solo_game is essentially the same as game except a user can play on their own.
 | player | string | - | players username | - | foreign key |
 | board | string | - | current state of the game board | - |  | 
 | winner | int | 0,1,2 | 0: in progress 1: won the game 2: lost the game | - | - | 
-| rules | int | 0< | reference to rule table id | - | foreign key | 
+| rules | int | 0< | reference to rule table name field | - | foreign key | 
 
 ### rules
 Contains preconfigured rulesets to use in a gomoku game.

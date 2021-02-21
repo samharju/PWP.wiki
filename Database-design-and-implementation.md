@@ -126,7 +126,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| id |||||| 
+| id | int | - | - | - | primary key | 
 | player1 | string | - | player 1 username | - | foreign key | 
 | player2 | string | - | player 2 username | - | foreign key | 
 | board | string | - | current state of the game board | - |  | 
@@ -140,19 +140,21 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| id | int | - | - | - | primary key |
+| player | string | - | players username | - | foreign key |
+| board | string | - | current state of the game board | - |  | 
+| winner | int | 0,1,2 | 0: in progress 1: won the game 2: lost the game | - | - | 
+| rules | int | - | reference to rule table id | - | foreign key | 
 
-
-### Rules
+### rules
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| id | int | - | - | - | primary key |
+|rows | int | 0< | gameboard rows | - | - | 
+|collumns | int | 0< | gameboard collumns | - | - | 
+| winning_tick_count | int | 0< | amount of ticks in a row to win game | - | - | 
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*

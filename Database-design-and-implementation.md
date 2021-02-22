@@ -300,5 +300,5 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 | DB planning and modeling,Typing up the plans | Tuukka Veteli | 2h | 
 | DB typing and planning, testing | Teemu Hannula | 5h | 
 |Project layout & CI setup| Sami Harju| 2h | 
-| DB tests & integration | Sami Harju | 5h | 
+| DB tests & integration | Sami Harju | 3h | 
 |||| 

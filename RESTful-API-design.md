@@ -123,8 +123,6 @@ You can get a maximum of 2.5 points after completing this section.
 | user | api/users/{user} | user information |
 | ruleset-list | api/rulesets | list of rules or game types |
 | ruleset |  api/rulesets/{ruleset} | edit / add rule |
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -172,8 +170,8 @@ ___
 | game | X | X |  | X | X | 
 | users | X |  |  | X |  | 
 | user | X | X |  |  | X | 
-| ruleset-list | X | X |  |  |  | 
-| ruleset | X |  |  | X | X | 
+| ruleset-list | X |  |  | X |  | 
+| ruleset | X | X |  |  | X | 
 
 
 ## API design

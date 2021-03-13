@@ -117,9 +117,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
+| game-list | api/games | list of games or new game |
+| game | api/games/{game}/ | a game instance |
+| users | api/users | list of users |
+| user | api/users/{user} | user information |
+| ruleset-list | api/rulesets | list of rules or game types |
+| ruleset |  api/rulesets/{ruleset} | edit / add rule |
 |Resource Name 1       |              |                      |
 |Resource Name 2       |              |                      |
-
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -163,12 +168,12 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
-
+| game-list | X |  |  | X |  | 
+| game | X | X |  | X | X | 
+| users | X |  |  | X |  | 
+| user | X | X |  |  | X | 
+| ruleset-list | X | X |  |  |  | 
+| ruleset | X |  |  | X | X | 
 
 
 ## API design

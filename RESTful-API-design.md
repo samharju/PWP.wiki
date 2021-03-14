@@ -1,9 +1,9 @@
 # Important information for Deadline 3
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 3** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 3** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -30,6 +30,7 @@ In this chapter, the students&nbsp;<strong>must design the RESTful API.The minim
 </p>
 
 <strong>The recommended step-by-step process &nbsp;is:</strong>
+
 <ol>
 <li><strong>Identify all the resources</strong>&nbsp;to be exposed by the Web API. To that end, students should make an abstraction of the concepts defined in section 1. Be aware that a one-to-one mapping between the resources and the concepts defined in section 1 is not usually the best option. Sometimes it is better to pack several concepts in the same resource.</li>
 <li><strong>Establish the resource hierarchy and assign a URI to each resource.</strong></li>
@@ -56,6 +57,7 @@ In this chapter, the students&nbsp;<strong>must design the RESTful API.The minim
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 25 points)</strong>
@@ -72,7 +74,9 @@ You can get a maximum of 25 points after completing this section. More detailed 
 # RESTful API design
 
 ## Resources and relations
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -85,7 +89,6 @@ You can get a maximum of 25 points after completing this section. More detailed 
 </ol>
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
 
-
 </bloquote>
 
 </details>
@@ -93,6 +96,7 @@ You can get a maximum of 25 points after completing this section. More detailed 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 2.5 points)</strong>
@@ -113,24 +117,23 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
+:pencil2: _This table might serve you as a guide_
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-| game-list | api/games | list of games or new game |
-| game | api/games/{game}/ | a game instance |
-| users | api/users | list of users |
-| user | api/users/{user} | user information |
-| ruleset-list | api/rulesets | list of rules or game types |
-| ruleset |  api/rulesets/{ruleset} | edit / add rule |
+| Resource name |      Resource url      |    Resource description     |
+| :-----------: | :--------------------: | :-------------------------: |
+|   game-list   |       api/games        |  list of games or new game  |
+|     game      |   api/games/{game}/    |       a game instance       |
+|     users     |       api/users        |        list of users        |
+|     user      |    api/users/{user}    |      user information       |
+| ruleset-list  |      api/rulesets      | list of rules or game types |
+|    ruleset    | api/rulesets/{ruleset} |       edit / add rule       |
 
-:pencil2: *Draw here your state machine diagram*
-
-
+:pencil2: _Draw here your state machine diagram_
 
 ## Uniform interface
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -146,6 +149,7 @@ Fill the following table with a description of how your resources are exposed to
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 0.75 point)</strong>
@@ -160,23 +164,65 @@ You can get a maximum of 0.75 points after completing this section.
 
 </details>
 
-___
+---
 
-:pencil2: *This table might serve you as a guide*
+:pencil2: _This table might serve you as a guide_
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-| game-list | X |  |  | X |  | 
-| game | X | X |  | X | X | 
-| users | X |  |  | X |  | 
-| user | X | X |  |  | X | 
-| ruleset-list | X |  |  | X |  | 
-| ruleset | X | X |  |  | X | 
+|              | **GET** | **PUT** | **PATCH** | **POST** | **DELETE** |
+| :----------: | :-----: | :-----: | :-------: | :------: | :--------: |
+|  game-list   |    X    |         |           |    X     |            |
+|     game     |    X    |    X    |           |          |     X      |
+|    users     |    X    |         |           |    X     |            |
+|     user     |    X    |    X    |           |          |     X      |
+| ruleset-list |    X    |         |           |    X     |            |
+|   ruleset    |    X    |    X    |           |    X     |     X      |
 
+### game-list (/games/)
+
+-   **GET:** Retrieves list of games from the database.
+
+-   **POST:** A game is added to the list of games
+
+### game (/games/{game_id}/)
+
+-   **GET:** Get current state of a given game
+
+-   **PUT:** Updates the game. Can change turn, add a character on the board etc. Adds a move to the moves array of a game. (maybe a messages array so players can communicate?)
+
+### users (/users/)
+
+-   **GET:** Retrieves list of all users.
+
+-   **POST:** Adds a new user to the list
+
+### user (/users/{user_id})
+
+-   **GET:** Retrieves a users info.
+
+-   **PUT:** Updates users info.
+
+-   **DELETE:** Deletes a user from the database.
+
+### ruleset_list (/rules/)
+
+-   **GET:** Gets a list of all available rule sets that have been added to the database.
+
+-   **POST:** Adds a new ruleset to the database
+
+### ruleset (/rules/{rule_name})
+
+-   **GET:** Retrieves a ruleset.
+
+-   **PUT:** The user who added the ruleset can update the rules.
+
+-   **POST:** Adds a new rule to the ruleset
+
+-   **DELETE:** Deletes ruleset
 
 ## API design
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -184,10 +230,10 @@ ___
 
 <bloquote>
 <p>Use any of the tools presented in Exercise 2 (e.g. Apiary) to document the API. Follow the format specified in that exercise also.
-You can take the <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> or <a href="https://cryptotrading.docs.apiary.io/#">Cryptotrading API</a>(created by previous year students) as a model. 
-
+You can take the <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> or <a href="https://cryptotrading.docs.apiary.io/#">Cryptotrading API</a>(created by previous year students) as a model.
 
 For all resources you must cover:
+
 <ul>
 <li>The possible HTTP methods exposed by this resource</li>
 <li>The headers in the request and responses</li>
@@ -208,6 +254,7 @@ For all resources you must cover:
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 13.75 points)</strong>
@@ -243,15 +290,12 @@ You can get a maximum of 13.75 points in this section:
 
 ---
 
-
-
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
-
 
 ## REST conformance
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -267,6 +311,7 @@ Explain briefly how your API meets REST principles. Focus specially in the four 
 ---
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 8.0 points)</strong>
@@ -293,16 +338,13 @@ You can get a maximum of 8.0 points in this section:
 
 ---
 
-
-
-:pencil2: *Write here your text*
-
-
+:pencil2: _Write here your text_
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |

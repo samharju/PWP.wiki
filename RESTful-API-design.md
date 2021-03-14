@@ -342,9 +342,9 @@ You can get a maximum of 8.0 points in this section:
 
 ## Resources allocation
 
-| **Task** | **Student** | **Estimated time** |
-| :------: | :---------: | :----------------: |
-|          |             |                    |
-|          |             |                    |
-|          |             |                    |
-|          |             |                    |
+|                **Task**                |  **Student**  | **Estimated time** |
+| :------------------------------------: | :-----------: | :----------------: |
+| resource method descriptions and paths | Tuukka Veteli |         1h         |
+|                                        |               |                    |
+|                                        |               |                    |
+|                                        |               |                    |

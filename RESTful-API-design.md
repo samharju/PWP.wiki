@@ -345,6 +345,6 @@ You can get a maximum of 8.0 points in this section:
 |                **Task**                |  **Student**  | **Estimated time** |
 | :------------------------------------: | :-----------: | :----------------: |
 | resource method descriptions and paths | Tuukka Veteli |         1h         |
-|                                        |               |                    |
-|                                        |               |                    |
+| resource table, interface table        | Teemu Hannula | 1h                 |
+| openapi paths creation                 | Teemu Hannula | 2h                 |
 |                                        |               |                    |

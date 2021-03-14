@@ -195,7 +195,7 @@ You can get a maximum of 0.75 points after completing this section.
 
 -   **POST:** Adds a new user to the list
 
-### user (/users/{user_id})
+### user (/users/{user_id}/)
 
 -   **GET:** Retrieves a users info.
 
@@ -209,7 +209,7 @@ You can get a maximum of 0.75 points after completing this section.
 
 -   **POST:** Adds a new ruleset to the database
 
-### ruleset (/rules/{rule_name})
+### ruleset (/rules/{rule_name}/)
 
 -   **GET:** Retrieves a ruleset.
 

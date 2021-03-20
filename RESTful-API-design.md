@@ -129,6 +129,7 @@ You can get a maximum of 2.5 points after completing this section.
 |    ruleset    | api/rulesets/{ruleset} |       edit / add rule       |
 
 :pencil2: _Draw here your state machine diagram_
+![diagram](uploads/Lines.png)
 
 ## Uniform interface
 

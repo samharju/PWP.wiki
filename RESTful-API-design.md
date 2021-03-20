@@ -121,12 +121,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 | Resource name |      Resource url      |    Resource description     |
 | :-----------: | :--------------------: | :-------------------------: |
-|   game-list   |       api/games        |  list of games or new game  |
+|     games     |       api/games        |  list of games or new game  |
 |     game      |   api/games/{game}/    |       a game instance       |
 |     users     |       api/users        |        list of users        |
 |     user      |    api/users/{user}    |      user information       |
-| ruleset-list  |      api/rulesets      | list of rules or game types |
-|    ruleset    | api/rulesets/{ruleset} |       edit / add rule       |
+|     rules     |      api/rulesets      | list of rules or game types |
+|     rule      | api/rulesets/{ruleset} |       edit / add rule       |
+|  leaderboard  | api/leaderboard        |      show leaderboard       |
 
 :pencil2: _Draw here your state machine diagram_
 ![diagram](uploads/Lines.png)

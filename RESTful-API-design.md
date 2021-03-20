@@ -125,8 +125,8 @@ You can get a maximum of 2.5 points after completing this section.
 |     game      |   api/games/{game}/    |       a game instance       |
 |     users     |       api/users/       |        list of users        |
 |     user      |    api/users/{user}    |      user information       |
-|     rules     |      api/rulesets/     | list of rules or game types |
-|     rule      | api/rulesets/{ruleset} |       edit / add rule       |
+|     rules     |      api/rules/        | list of rules or game types |
+|     rule      | api/rules/{rule}       |       edit / add rule       |
 |  leaderboard  | api/leaderboard/       |      show leaderboard       |
 
 :pencil2: _Draw here your state machine diagram_
@@ -172,12 +172,12 @@ You can get a maximum of 0.75 points after completing this section.
 
 |              | **GET** | **PUT** | **PATCH** | **POST** | **DELETE** |
 | :----------: | :-----: | :-----: | :-------: | :------: | :--------: |
-|    games     |    X    |         |           |    X     |            |
-|    game      |    X    |    X    |           |          |     X      |
-|    users     |    X    |         |           |    X     |            |
-|    user      |    X    |    X    |           |          |     X      |
-|    rule      |    X    |         |           |    X     |            |
-|    rules     |    X    |    X    |           |    X     |     X      |
+| games        |    X    |         |           |    X     |            |
+| game         |    X    |    X    |           |          |     X      |
+| users        |    X    |         |           |    X     |            |
+| user         |    X    |    X    |           |          |     X      |
+| rules        |    X    |         |           |    X     |            |
+| rule         |    X    |    X    |           |    X     |     X      |
 | leaderboard  |    X    |         |           |          |            |
 
 ### game-list (/games/)

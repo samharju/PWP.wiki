@@ -343,14 +343,13 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: _Write here your text_
 #### Adressability: 
-Every resource that's required by the users is adressable by uri:s.
-
+Every resource that's required by the client is adressable by uri:s via http requests defined in this document. 
 #### Statelessness
-The server doesnt care about any previous requests. Every request is independent.
+The server doesnt care about any previous or future requests. Every request is independent and handled in isolation.
 #### Uniform Interface
 The resources are acessed and altered only by GET POST PUT and DELETE http requests adressed to the resource that the client wants to fetch or alter.
 #### Connectivity of resources
-Every resource is linked to another resource by at least one link. Most have multiple links (see picture above)
+Every resource is linked to another resource by at least one link. Most have multiple links to other resources (see picture above).
 
 ## Resources allocation
 
@@ -359,4 +358,4 @@ Every resource is linked to another resource by at least one link. Most have mul
 | resource method descriptions and paths | Tuukka Veteli |         1h         |
 | resource table, interface table        | Teemu Hannula | 1h                 |
 | openapi paths creation                 | Teemu Hannula | 2h                 |
-| Rest conformity                        |               |		  30min       |
+| Rest conformity etc                    | Tuukka Veteli |		   1h         |

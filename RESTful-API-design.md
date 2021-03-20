@@ -121,13 +121,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 | Resource name |      Resource url      |    Resource description     |
 | :-----------: | :--------------------: | :-------------------------: |
-|     games     |       api/games        |  list of games or new game  |
+|     games     |       api/games/       |  list of games or new game  |
 |     game      |   api/games/{game}/    |       a game instance       |
-|     users     |       api/users        |        list of users        |
+|     users     |       api/users/       |        list of users        |
 |     user      |    api/users/{user}    |      user information       |
-|     rules     |      api/rulesets      | list of rules or game types |
+|     rules     |      api/rulesets/     | list of rules or game types |
 |     rule      | api/rulesets/{ruleset} |       edit / add rule       |
-|  leaderboard  | api/leaderboard        |      show leaderboard       |
+|  leaderboard  | api/leaderboard/       |      show leaderboard       |
 
 :pencil2: _Draw here your state machine diagram_
 ![diagram](uploads/Lines.png)
@@ -172,12 +172,13 @@ You can get a maximum of 0.75 points after completing this section.
 
 |              | **GET** | **PUT** | **PATCH** | **POST** | **DELETE** |
 | :----------: | :-----: | :-----: | :-------: | :------: | :--------: |
-|  game-list   |    X    |         |           |    X     |            |
-|     game     |    X    |    X    |           |          |     X      |
+|    games     |    X    |         |           |    X     |            |
+|    game      |    X    |    X    |           |          |     X      |
 |    users     |    X    |         |           |    X     |            |
-|     user     |    X    |    X    |           |          |     X      |
-| ruleset-list |    X    |         |           |    X     |            |
-|   ruleset    |    X    |    X    |           |    X     |     X      |
+|    user      |    X    |    X    |           |          |     X      |
+|    rule      |    X    |         |           |    X     |            |
+|    rules     |    X    |    X    |           |    X     |     X      |
+| leaderboard  |    X    |         |           |          |            |
 
 ### game-list (/games/)
 

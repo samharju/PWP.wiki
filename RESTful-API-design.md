@@ -340,7 +340,13 @@ You can get a maximum of 8.0 points in this section:
 ---
 
 :pencil2: _Write here your text_
+#### Adressability
 
+#### Statelessness
+
+#### Uniform Interface
+
+#### Connectivity of resources
 ## Resources allocation
 
 |                **Task**                |  **Student**  | **Estimated time** |

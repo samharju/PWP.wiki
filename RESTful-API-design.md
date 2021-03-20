@@ -343,14 +343,14 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: _Write here your text_
 #### Adressability: 
-	Every resource that's required by the users is adressable by uri:s.
+Every resource that's required by the users is adressable by uri:s.
 
 #### Statelessness
-	The server doesnt care about any previous requests. Every request is independent.
+The server doesnt care about any previous requests. Every request is independent.
 #### Uniform Interface
-	The resources are acessed and altered only by GET POST PUT and DELETE http requests adressed to the resource that the client wants to fetch or alter.
+The resources are acessed and altered only by GET POST PUT and DELETE http requests adressed to the resource that the client wants to fetch or alter.
 #### Connectivity of resources
-	Every resource is linked to another resource by at least one link. Most have multiple links (see picture above)
+Every resource is linked to another resource by at least one link. Most have multiple links (see picture above)
 
 ## Resources allocation
 

@@ -360,4 +360,4 @@ Every resource is linked to another resource by at least one link. Most have mul
 | resource method descriptions and paths | Tuukka Veteli |         1h         |
 | resource table, interface table        | Teemu Hannula | 1h                 |
 | openapi paths creation                 | Teemu Hannula | 2h                 |
-| Rest conformity etc                    | Tuukka Veteli |		   1h         |
+| Rest conformity, documentation.        | Tuukka Veteli |         3h         |

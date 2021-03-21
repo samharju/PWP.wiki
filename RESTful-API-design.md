@@ -359,6 +359,6 @@ Every resource is linked to another resource by at least one link. Most have mul
 | :------------------------------------: | :-----------: | :----------------: |
 | resource method descriptions and paths | Tuukka Veteli |         1h         |
 | resource table, interface table        | Teemu Hannula | 1h                 |
-| openapi paths creation                 | Teemu Hannula | 2h                 |
+| openapi paths creation etc.            | Teemu Hannula | 3h                 |
 | Rest conformity, documentation.        | Tuukka Veteli |         3h         |
 | Api diagram and struggling with apiary | Sami Harju    | 3h|

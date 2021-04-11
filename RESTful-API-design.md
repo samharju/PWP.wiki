@@ -177,7 +177,7 @@ You can get a maximum of 0.75 points after completing this section.
 | users        |    X    |         |           |    X     |            |
 | user         |    X    |    X    |           |          |     X      |
 | rules        |    X    |         |           |    X     |            |
-| rule         |    X    |    X    |           |    X     |     X      |
+| rule         |    X    |    X    |           |          |     X      |
 | leaderboard  |    X    |         |           |          |            |
 
 ### game-list (/games/)

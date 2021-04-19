@@ -76,6 +76,13 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
+| Resource name |      Resource url      |    Resource description     |
+| :-----------: | :--------------------: | :-------------------------: |
+|     users     |       api/users/       |        list of users, create new user, retrieve auth token        |
+|     user      |    api/users/{user}    |      user information       |
+|     rules     |      api/rules/        | list of rules, create rule |
+|     rule      | api/rules/{rule}       |       rule details       |
+|  leaderboard  | api/leaderboard/       |      show leaderboard       |
 
 
 ## Resources implementation

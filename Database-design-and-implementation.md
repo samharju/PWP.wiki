@@ -142,9 +142,9 @@ Define rule model. Used to define size of the board in game model and game winni
 | :------:              | :-------:      | :--------------:              | :-------------:                      | :-----------------:      | :--------:            |
 | Name of the attribute | Attribute type | Values that the type can take | Description of the attribute         | Uniquenes, default...    | keys and foreign keys |
 | name                  | string         | 0<                            | -                                    | -                        | primary key           |
-| rows                  | int            | 0<                            | gameboard rows                       | -                        | -                     |
-| columns               | int            | 0<                            | gameboard columns                    | -                        | -                     |
-| winning_tick_count    | int            | 0<                            | amount of ticks in a row to win game | -                        | -                     |
+| rows                  | int            | 3-10                            | gameboard rows                       | -                        | -                     |
+| columns               | int            | 3-10                            | gameboard columns                    | -                        | -                     |
+| winning_tick_count    | int            | 3=<                            | amount of ticks in a row to win game | -                        | -                     |
 | author                | string         | -                             | creator                              | nullable if user removed | foreign key           |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*

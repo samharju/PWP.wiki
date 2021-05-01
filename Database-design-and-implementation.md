@@ -19,8 +19,7 @@ In this section you must implement:
 <li>Data models access methods (if needed)</li>
 <li>Populating the database using the models you have created</li>
 <li>A simple testing showing that your ORM works as expected</li>
-
-<ul>
+</ul>
 </bloquote>
 <strong>In this section you should aim for a high quality small implementation instead of implementing a lot of features containing bugs and lack of proper documentation.</strong>
 <h3>SECTION GOALS:</h3>
@@ -108,59 +107,45 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ---
 
 ## Database diagram
-![](https://cdn.discordapp.com/attachments/800981048686411779/813013974261170196/unknown.png)
+![](uploads/db.png)
 ### user
-Contains all the users. username is referenced by game and solo_game.
+Define user model. Username used as primary key and is referenced by game and rule tables.
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| username | string | - | - | unique | primary key | 
-| password | string | - | - |        |             | 
-| win_precentage| float | 0< | total win% | - | - |
-| wins | int | 0< | total wins | - | - |
-| losses | int | 0< | total losses | - | - | 
+| **Name**              | **Type**       | **Restrictions**              | **Description**              | **Characteristics**   | **Links**             |
+| :------:              | :-------:      | :--------------:              | :-------------:              | :-----------------:   | :--------:            |
+| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniquenes, default... | keys and foreign keys |
+| username              | string         | letters, numbers, and @.+-_   | username                     | unique                | primary key           |
+| password              | string         | min length 5                  | password                     | encrypted             | -                     |
+| win_percentage        | float          | 0<                            | total win ratio              | default 0, max 1      | -                     |
+| wins                  | int            | 0<                            | total wins                   | default 0             | -                     |
+| losses                | int            | 0<                            | total losses                 | default 0             | -                     |
 
 
 ### game
-Contains a list of games that have been/are being played players of the game are linked to the game via the foreign keys "player1" and "player2". Field "rules" is a foreign key to the "rules" tables id where various rulesets can be entered.
+Define game model. Players of the game are linked to the game via the foreign keys "player1" and "player2". Field "rule" is a foreign key to the "rule" table.
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| id | int | 0< | - | - | primary key | 
-| player1 | string | - | player 1 username | - | foreign key | 
-| player2 | string | - | player 2 username | - | foreign key | 
-| board | string | - | current state of the game board | - |  | 
-| turn | int | 0,1,2 | which players turn it is | - |  | 
-| winner | int | 0,1,2 | 0: in progress 1: p1 won the game 2: p2 won the game | - | - | 
-| rules | string | 0< | reference to rule table name field | - | foreign key | 
+| **Name**              | **Type**       | **Restrictions**              | **Description**                                     | **Characteristics**      | **Links**             |
+| :------:              | :-------:      | :--------------:              | :-------------:                                     | :-----------------:      | :--------:            |
+| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute                        | Uniquenes, default...    | keys and foreign keys |
+| id                    | int            | 0<                            | -                                                   | -                        | primary key           |
+| player1               | string         | -                             | player 1 username                                   | nullable if user removed | foreign key           |
+| player2               | string         | -                             | player 2 username                                   | default null             | foreign key           |
+| board                 | string         | -                             | current state of the game board                     | -                        |                       |
+| turn                  | int            | 0,1,2                         | 0: not started/finished, 1: player , 2: player2     | -                        |                       |
+| winner                | int            | 0,1,2                         | 0: undeclared 1: p1 won the game 2: p2 won the game | -                        | -                     |
+| rule                  | string         | not null                      | define board size                                   | -                        | foreign key           |
 
+### rule
+Define rule model. Used to define size of the board in game model and game winning condition.
 
-### solo_game
-
-Solo_game is essentially the same as game except a user can play on their own.
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| id | int | 0< | - | - | primary key |
-| player | string | - | players username | - | foreign key |
-| board | string | - | current state of the game board | - |  | 
-| winner | int | 0,1,2 | 0: in progress 1: won the game 2: lost the game | - | - | 
-| rules | int | 0< | reference to rule table name field | - | foreign key | 
-
-### rules
-Contains preconfigured rulesets to use in a gomoku game.
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-| name | string | 0< | - | - | primary key |
-|rows | int | 0< | gameboard rows | - | - | 
-|collumns | int | 0< | gameboard collumns | - | - | 
-| winning_tick_count | int | 0< | amount of ticks in a row to win game | - | - | 
-
+| **Name**              | **Type**       | **Restrictions**              | **Description**                      | **Characteristics**      | **Links**             |
+| :------:              | :-------:      | :--------------:              | :-------------:                      | :-----------------:      | :--------:            |
+| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute         | Uniquenes, default...    | keys and foreign keys |
+| name                  | string         | 0<                            | -                                    | -                        | primary key           |
+| rows                  | int            | 0<                            | gameboard rows                       | -                        | -                     |
+| columns               | int            | 0<                            | gameboard columns                    | -                        | -                     |
+| winning_tick_count    | int            | 0<                            | amount of ticks in a row to win game | -                        | -                     |
+| author                | string         | -                             | creator                              | nullable if user removed | foreign key           |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -294,11 +279,11 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 :pencil2: *You do not need to write anything here. Just complete the implementation*
 
 ---
-## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-| DB planning and modeling,Typing up the plans | Tuukka Veteli | 2h | 
-| DB typing and planning, testing | Teemu Hannula | 5h | 
-|Project layout & CI setup| Sami Harju| 2h | 
-| DB tests & integration | Sami Harju | 3h | 
-|||| 
+## Resources allocation
+| **Task**                                     | **Student**   | **Estimated time** |
+| :------:                                     | :----------:  | :----------------: |
+| DB planning and modeling,Typing up the plans | Tuukka Veteli | 2h                 |
+| DB typing and planning, testing              | Teemu Hannula | 5h                 |
+| Project layout & CI setup                    | Sami Harju    | 2h                 |
+| DB tests & integration                       | Sami Harju    | 3h                 |
+| Meeting action points, updates               | Sami Harju    | 1h                 |

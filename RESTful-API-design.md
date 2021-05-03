@@ -202,7 +202,7 @@ You can get a maximum of 0.75 points after completing this section.
 
 -   **GET:** Retrieves a users info.
 
--   **PUT:** Updates users info.
+-   **PUT:** Update user password.
 
 -   **DELETE:** Deletes a user from the database.
 
@@ -295,7 +295,7 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>  
   
-### https://linesapi.docs.apiary.io/#  
+Start the api server and see http://localhost:8000/docs
 
 ## REST conformance
 
@@ -361,4 +361,5 @@ Every resource is linked to another resource by at least one link. Most have mul
 | resource table, interface table        | Teemu Hannula | 1h                 |
 | openapi paths creation etc.            | Teemu Hannula | 3h                 |
 | Rest conformity, documentation.        | Tuukka Veteli |         3h         |
-| Api diagram and struggling with apiary | Sami Harju    | 3h|
+| Api diagram and struggling with apiary | Sami Harju    | 3h                 |
+| Openapi spec writing, server routes    | Sami Harju    | 3h                 |

@@ -76,15 +76,18 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
-| Resource name |      Resource url      |    Resource description     |
-| :-----------: | :--------------------: | :-------------------------: |
-|     users     |       api/users/       |        list of users, create new user, retrieve auth token        |
-|     user      |    api/users/{user}    |      user information       |
-|     rules     |      api/rules/        | list of rules, create rule |
-|     rule      | api/rules/{rule}       |       rule details       |
-|     games     | api/games/             |    available game listing  | 
-|     game      | api/games/{game}/      |  game details              |
-|  leaderboard  | api/leaderboard/       |      show leaderboard       |
+
+| Resource name | Resource url               | GET                    | PUT                        | POST            | DELETE      |
+| :-----------: | :--------------------:     | :--------------------: | :-----:                    | :-----:         | :-----:     |
+| users         | api/users/                 | list all users         | -                          | create new user | -           |
+| user          | api/users/{user}/          | user information       | update password            | -               | remove user |
+| rules         | api/rules/                 | list all rules         | -                          | create new rule |             |
+| rule          | api/rules/{rule}/          | rule details           | -                          | -               | remove rule |
+| games         | api/games/                 | available game listing | -                          | create new game | -           |
+| game          | api/games/{game}/          | game details           |                            |                 |             |
+| game          | api/games/{game}/join/     | -                      | join game as second player | -               | -           |
+| game          | api/games/{game}/add-move/ | -                      | add a X or O to game       | -               | -           |
+| leaderboard   | api/leaderboard/           | show leaderboard       | -                          | -               | -           |
 
 
 ## Resources implementation

@@ -211,11 +211,12 @@ In this section you can get a maximum of <strong>12</strong> points:
 :pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+| **Task**           | **Student**   | **Estimated time** |
+| :------:           | :----------:  | :----------------: |
+| Api implementation | Sami Harju    | 20h                |
+| Api implementation | Teemu Hannula | 10h                |
+| Api testing        | Tuukka Veteli | 10h                |
+| Fixing bugs        | Sami Harju    | 5h                 |
+||||
 
 

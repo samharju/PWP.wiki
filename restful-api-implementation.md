@@ -82,6 +82,8 @@ A list of all implemented resources. Consider that not all resources that you ha
 |     user      |    api/users/{user}    |      user information       |
 |     rules     |      api/rules/        | list of rules, create rule |
 |     rule      | api/rules/{rule}       |       rule details       |
+|     games     | api/games/             |    available game listing  | 
+|     game      | api/games/{game}/      |  game details              |
 |  leaderboard  | api/leaderboard/       |      show leaderboard       |
 
 

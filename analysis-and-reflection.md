@@ -117,6 +117,10 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
+Hardest time for project was DL3, hypermedia API documentation requires lot of work.
+There was some confusion how selection between Flask and Django would affect and need to be done.
+Resource and relation tables and images was found very usefully. Deadlines before and after DL3 was easier to cope, of course implementation itself was effort and Django framework was new for most part of team members.
+
 
 
 ## Comments about the project
@@ -155,6 +159,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
+
 This was very interesting project. Work amount was quite big, choose to select 6 deadline was very good, amount of documentation would be easy to underestimate. Those who started some week before deadline would be busy.
 We selected to use Django, it definitely is professional way to work. Perhaps somehow too professional, it may block what actually is happening interface. I our case we had Django professional in team, Sami, this caused some bias in implementation. Everyone however contributed and those one learned most was those who had less experience.
 
@@ -195,6 +200,9 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+Lovelace is good environment, but sometime it may be bit annoying to figure out what is wrong in code, if it works but just is not accepted.  Perhaps that is also place to learn.  Structure for course is good. Exercises was not too hard but still presented each subject thoroughly. 
+
 
 
 ## Resources allocation

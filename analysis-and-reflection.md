@@ -155,6 +155,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
+This was very interesting project. Work amount was quite big, choose to select 6 deadline was very good, amount of documentation would be easy to underestimate. Those who started some week before deadline would be busy.
+We selected to use Django, it definitely is professional way to work. Perhaps somehow too professional, it may block what actually is happening interface. I our case we had Django professional in team, Sami, this caused some bias in implementation. Everyone however contributed and those one learned most was those who had less experience.
 
 
 

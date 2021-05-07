@@ -217,6 +217,6 @@ In this section you can get a maximum of <strong>12</strong> points:
 | Api implementation | Teemu Hannula | 12h                |
 | Api testing        | Tuukka Veteli | 10h                |
 | Fixing bugs        | Sami Harju    | 5h                 |
+| GIT learning       | Teemu Hannula | 2d                 |
 ||||
-
 

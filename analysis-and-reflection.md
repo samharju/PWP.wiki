@@ -77,7 +77,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: *Write here your text*
-
+This api and client could be expanded and polished a lot. As we are implementing a sort of gaming backend, it would be really useful to provide optional websocket communication for the game resource to get rid of polling when game is active. It is something that we will implement in this project in the future, because it's a cool and useful feature. The api design part was good, as the link relations diagram changed the initial idea and the api makes a lot more sense now.
 
 
 ## Lessons learnt
@@ -208,7 +208,7 @@ Lovelace is good environment, but sometime it may be bit annoying to figure out 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|  |  |  | 
 |||| 
 |||| 
 |||| 

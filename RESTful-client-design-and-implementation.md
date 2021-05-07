@@ -271,7 +271,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|GUI client implementation| Tuukka Veteli | 32h | 
 |||| 
 |||| 
 |||| 

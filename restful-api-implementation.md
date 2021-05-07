@@ -214,7 +214,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 | **Task**           | **Student**   | **Estimated time** |
 | :------:           | :----------:  | :----------------: |
 | Api implementation | Sami Harju    | 20h                |
-| Api implementation | Teemu Hannula | 10h                |
+| Api implementation | Teemu Hannula | 12h                |
 | Api testing        | Tuukka Veteli | 10h                |
 | Fixing bugs        | Sami Harju    | 5h                 |
 ||||

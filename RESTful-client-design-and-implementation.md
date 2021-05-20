@@ -286,6 +286,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+Client using our API can be tested in this address: [http://gomoku-clnt.herokuapp.com](http://gomoku-clnt.herokuapp.com/)
+
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|

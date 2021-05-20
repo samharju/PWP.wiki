@@ -116,20 +116,20 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
-Application is created to test and use our Lines Api. Application provides functional way to use applications and demonstrate it main features and play tiktok games.
-Features in application
+Application is created to test and use our Lines Api. Application provides functional way to use applications and demonstrate it main features and play tiktok games with it.
+*Features in application:*
 * login screen, if username is not in database application provide possibility to create new user
- ** Application does not inform if username already exist.
+  * Application does not inform if username already exist.
 * When login succeed main menu opens. There is three possible selections
- * Create Rule Set
-  * Create ruleset page user can create new ruleset, name, grid size and amount of tics needed.
- * Create game
-  * Opens page where ruleset can be selected and created new game based on it
-  * After game is created user moves to game board waiting other player
- * Join game 
-  * Possibility to select and join existing game
- * When game is selected user moves to game board and can make first move
-Missing from application:
+  * Create Rule Set
+    * Create ruleset page user can create new ruleset, name, grid size and amount of tics needed.
+  * Create game
+    * Opens page where ruleset can be selected and created new game based on it
+    * After game is created user moves to game board waiting other player
+  * Join game 
+    * Possibility to select and join existing game
+  * When game is selected user moves to game board and can make first move
+*Missing from application:*
 There is no leaderboard or user list implemented
 
 

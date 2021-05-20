@@ -117,7 +117,8 @@ You can get a maximum of 2.0 points in this section:
 :pencil2: *Write here your text*
 
 Application is created to test and use our Lines Api. Application provides functional way to use applications and demonstrate it main features and play tiktok games with it.
-*Features in application:*
+
+Features in application:
 * login screen, if username is not in database application provide possibility to create new user
   * Application does not inform if username already exist.
 * When login succeed main menu opens. There is three possible selections
@@ -129,7 +130,8 @@ Application is created to test and use our Lines Api. Application provides funct
   * Join game 
     * Possibility to select and join existing game
   * When game is selected user moves to game board and can make first move
-*Missing from application:*
+
+Missing from application:
 There is no leaderboard or user list implemented
 
 
